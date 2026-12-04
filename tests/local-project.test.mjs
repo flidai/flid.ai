@@ -96,6 +96,7 @@ test("keeps the public site at the root and the brand guide as a reference", asy
   assert.match(rootPage, /Jacob Østergaard/);
   assert.doesNotMatch(rootPage, /Ganesh Kambli|Meet the team/);
   assert.match(productsPage, /LeapView/);
+  assert.match(productsPage, /href="https:\/\/alloycatalog\.com\/"[^>]*>Visit Alloy Catalog/);
   assert.match(productsPage, /href="\/products\/"[^>]*>Products\s*</i);
   assert.match(productsPage, /href="\/about\/"[^>]*>About\s*</i);
   assert.match(aboutPage, /A Danish product lab building\s*<span>durable systems\.<\/span>/i);

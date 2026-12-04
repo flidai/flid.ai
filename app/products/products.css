@@ -165,6 +165,10 @@
   padding-block: clamp(80px, 11vw, 170px);
 }
 
+.product-card + .product-card {
+  border-top: 1px solid var(--borderColor-default);
+}
+
 .product-card-index {
   color: var(--fgColor-accent);
   font-family: var(--font-geist-mono), monospace;
